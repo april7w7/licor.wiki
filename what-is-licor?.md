@@ -1,4 +1,4 @@
-# Liquor Wiki (Updater)
+# Licor Wiki (Updater)
 
 Welcome to the Licor (Updater) project wiki!
 
@@ -11,19 +11,11 @@ Licor is a **Bash** script developed to facilitate interactive Arch Linux packag
 - Flatpak (optional, but recommended for a full upgrade)
 
 ## Usage
-1. **Clone this repository:**
-   ```bash
-   wget clone https://github.com/seu-usuario/licor-updater.git
-
-## Navigate to the script directory:
-
-     bash
-
-     cd liquor-updater
+1 download licor-updater.sh
 
 Run the script:
 
-    ./liquor-updater.sh
+    ./licor-updater.sh
 
 Available Options
 
