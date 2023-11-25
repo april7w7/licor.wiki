@@ -13,7 +13,7 @@ Licor is a **Bash** script developed to facilitate interactive Arch Linux packag
 ## Usage
 1. **Clone this repository:**
    ```bash
-   git clone https://github.com/seu-usuario/licor-updater.git
+   wget clone https://github.com/seu-usuario/licor-updater.git
 
 ## Navigate to the script directory:
 
