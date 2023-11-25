@@ -6,7 +6,7 @@ Welcome to the Licor (Updater) project wiki!
 Licor is a **Bash** script developed to facilitate interactive Arch Linux package updates.
 
 ## Requirements
--Arch Linux
+-Arch Linux (or based distro)
 - yay (optional, but recommended for a full update)
 - Flatpak (optional, but recommended for a full upgrade)
 
