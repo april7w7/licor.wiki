@@ -27,7 +27,7 @@ Run the script:
 
 Available Options
 
-The script offers the following options:
+## The script offers the following options:
 
     Update all packages: Updates all packages on the system, including those installed by yay and Flatpak.
 
@@ -43,7 +43,7 @@ The script offers the following options:
 
     Exit: Exits the script.
 
-Important notes
+## Important notes
 
     Make sure you have yay and Flatpak installed to take full advantage of the upgrade options.
 
